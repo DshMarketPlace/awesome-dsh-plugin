@@ -104,7 +104,6 @@ categories:
       - repo: WYH66666666/DSH-Transparent-UI-Plugin
       - repo: kingOfSoySauce/dsh-liang-skin
       - repo: GGBond2424648901/deep-whale-day-night-theme
-      - repo: RevolutionLA/dsh-dream-skin
 
   - name: Plugin Managers & Marketplaces
     slug: market
