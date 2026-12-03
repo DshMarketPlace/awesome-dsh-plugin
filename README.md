@@ -139,14 +139,13 @@ Essential plugins recommended for new DSH users:
 - [dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — Rewind conversation and workspace state, powered by a persistent Change Ledger. ★0.1k · [Details](https://dshmarketplace.dev/plugins/anionex-dsh-turn-rewind)
 - [dsh-claude-ux](https://github.com/eri64/dsh-claude-ux) — DSH plugin: Claude-style Chinese risk control & conversation autonomy for DeepSeek Harness web ★0.1k
 - [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) — Import full-fidelity chat histories from 13 coding agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, opencode, and more) as resumable DeepSeek Harness sessions, with reverse export back to Claude Code. ★0.2k · [Details](https://dshmarketplace.dev/plugins/nwflower-dsh-chat-import)
-- [dsh-prompt-profiles](https://github.com/knopki/dsh-prompt-profiles) — Per-session prompt profiles for DeepSeek Harness: reusable system-prompt sections, grouped into named profiles, sealed into the session prompt (repository archived).
+- [dsh-prompt-profiles](https://github.com/knopki/dsh-prompt-profiles) — Per-session prompt profiles for DeepSeek Harness: reusable system-prompt sections, grouped into named profiles, sealed into the session prompt.
 
 ### Theme & Appearance
 
 - [DSH-Transparent-UI-Plugin](https://github.com/WYH66666666/DSH-Transparent-UI-Plugin) — 是一层高自由度的玻璃质感主题，套在 DeepSeek Harness 网页端。顶栏、侧边栏、输入框、统计行、轨迹视图都成了磨砂玻璃片。玻璃模糊度、磨砂度、背景（流体或自定义壁纸，壁纸还能单独调模糊和磨砂）全都能在设置卡片里自由调节。关掉开关就回到原生界面，不改 DSH 任何一行源码。 ★0.4k
 - [dsh-liang-skin](https://github.com/kingOfSoySauce/dsh-liang-skin) — Adaptive reasoning slider skin that maps each model's available reasoning efforts onto a 0–30 visual intensity scale, with synchronized portraits, background, and interface colors. ★0.2k
 - [deep-whale-day-night-theme](https://github.com/GGBond2424648901/deep-whale-day-night-theme) — Non-commercial day/night whale-girl skin for official Harness rc.7: current no-viewport-frame layout, paired crystal-workshop and moon-tide scenes, chibi companions, translucent ornaments, and lightweight ambience. ★0.1k · [Details](https://dshmarketplace.dev/plugins/ggbond2424648901-deep-whale-day-night-theme)
-- [dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) — One-command skin plugin: 8 original themes, translucent wallpaper with opacity/blur, per-user accent, and shareable theme-pack import/export, favorites and surprise-me — purely native on DSH's token system. ★0.2k · [Details](https://dshmarketplace.dev/plugins/revolutionla-dsh-dream-skin) (repository deleted; link is dead)
 
 ### Plugin Managers & Marketplaces
 
