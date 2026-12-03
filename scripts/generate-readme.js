@@ -1,5 +1,10 @@
 #!/usr/bin/env node
 
+// MARKETPLACE_OFFLINE=1 is POSIX shell syntax and cannot appear in an npm script on Windows, where
+// scripts run through cmd.exe. Accept the flag too, so `npm test` is one portable command line:
+// either `--offline` on the command line or the environment variable works.
+if (process.argv.includes('--offline')) process.env.MARKETPLACE_OFFLINE = '1'
+
 const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
