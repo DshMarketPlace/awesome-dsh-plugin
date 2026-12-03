@@ -2,7 +2,7 @@
   "name": "awesome-dsh-plugin",
   "version": "1.0.0",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "description": "A curated list of useful plugins for DeepSeek Harness",
   "scripts": {
