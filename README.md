@@ -139,7 +139,6 @@ Essential plugins recommended for new DSH users:
 - [dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — Rewind conversation and workspace state, powered by a persistent Change Ledger. ★0.1k · [Details](https://dshmarketplace.dev/plugins/anionex-dsh-turn-rewind)
 - [dsh-claude-ux](https://github.com/eri64/dsh-claude-ux) — DSH plugin: Claude-style Chinese risk control & conversation autonomy for DeepSeek Harness web ★0.1k
 - [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) — Import full-fidelity chat histories from 13 coding agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, opencode, and more) as resumable DeepSeek Harness sessions, with reverse export back to Claude Code. ★0.2k · [Details](https://dshmarketplace.dev/plugins/nwflower-dsh-chat-import)
-- [dsh-prompt-profiles](https://github.com/knopki/dsh-prompt-profiles) — Per-session prompt profiles for DeepSeek Harness: reusable system-prompt sections, grouped into named profiles, sealed into the session prompt.
 
 ### Theme & Appearance
 
