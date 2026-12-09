@@ -125,6 +125,7 @@ Essential plugins recommended for new DSH users:
 - [dsh_workflow](https://github.com/icetomoyo/dsh_workflow) — UltraCode-style multi-agent orchestration: a generatable, savable, governable, observable, resumable workflow layer. ★0.1k · [Details](https://dshmarketplace.dev/plugins/icetomoyo-dsh-workflow)
 - [mstar-harness](https://github.com/btspoony/mstar-harness) — Skill-driven harness/loop engineering workflow agent plugin. ★0.1k · [Details](https://dshmarketplace.dev/plugins/btspoony-mstar-harness)
 - [dsh-automation](https://github.com/titanwings/dsh-automation) — Scheduled coding runs in fresh agent sessions with auditable history. ★0.1k · [Details](https://dshmarketplace.dev/plugins/titanwings-dsh-automation)
+- [openpals](https://github.com/chishan-ai/openpals) — Multiplayer E2EE multi-agent collaboration rooms for DeepSeek Harness — zero servers, local-first sovereignty (MIT)
 
 ### Skills
 

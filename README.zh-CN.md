@@ -125,6 +125,7 @@ dsh plugin --profile web add dshmarketplace-plugin
 - [dsh_workflow](https://github.com/icetomoyo/dsh_workflow) — 把 UltraCode 式多 Agent 调度带给 DSH：可生成、可保存、可治理、可观察、可恢复的 Workflow 层。 ★0.1k · [详情](https://dshmarketplace.dev/plugins/icetomoyo-dsh-workflow)
 - [mstar-harness](https://github.com/btspoony/mstar-harness) — 技能驱动的 harness/loop 工程化工作流插件。 ★0.1k · [详情](https://dshmarketplace.dev/plugins/btspoony-mstar-harness)
 - [dsh-automation](https://github.com/titanwings/dsh-automation) — 定时任务：让 Coding 任务按计划在全新 Agent Session 中运行，保留可审计历史。 ★0.1k · [详情](https://dshmarketplace.dev/plugins/titanwings-dsh-automation)
+- [openpals](https://github.com/chishan-ai/openpals) — Multiplayer E2EE multi-agent collaboration rooms for DeepSeek Harness — zero servers, local-first sovereignty (MIT)
 
 ### Skills
 
