@@ -1,6 +1,6 @@
 {
   "total": 9909,
-  "count": 63,
+  "count": 64,
   "results": [
     {
       "fullName": "dsh-market/dsh-market",
@@ -2291,6 +2291,42 @@
       ],
       "inRegistry": true,
       "url": "https://dshmarketplace.dev/plugins/vlln-whale-girl"
+    },
+    {
+      "fullName": "chishan-ai/openpals",
+      "name": "openpals",
+      "owner": "chishan-ai",
+      "repo": "openpals",
+      "subpath": null,
+      "summary": "Multiplayer E2EE multi-agent collaboration rooms for DeepSeek Harness — zero servers, local-first sovereignty (MIT)",
+      "summaryZh": null,
+      "category": null,
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 0,
+      "pushedAt": "2026-12-07T12:38:42.000Z",
+      "repoUrl": "https://github.com/chishan-ai/openpals",
+      "npmPackage": null,
+      "installKind": "github",
+      "install": "dsh plugin --profile web add github:chishan-ai/openpals",
+      "installable": true,
+      "installOptions": [
+        {
+          "label": "GitHub",
+          "cmd": "dsh plugin --profile web add github:chishan-ai/openpals",
+          "note": "Installing from GitHub runs the project's build script, which pnpm blocks until you allowlist it — run the command once and pnpm prints the exact key to add under `allowBuilds` in ~/.dsh/profiles/web/pnpm-workspace.yaml."
+        }
+      ],
+      "installCheck": null,
+      "installCheckedAt": null,
+      "installCheckDsh": null,
+      "installFallback": null,
+      "blockedBuilds": [],
+      "riskFlags": [
+        "terminal surface"
+      ],
+      "inRegistry": false,
+      "url": "https://github.com/chishan-ai/openpals"
     }
   ]
 }
