@@ -80,6 +80,7 @@ categories:
       - repo: icetomoyo/dsh_workflow
       - repo: btspoony/mstar-harness
       - repo: titanwings/dsh-automation
+      - repo: ABI-ZTROS/Make-Big-Fish-Great-Again
 
   - name: Skills
     slug: skill
