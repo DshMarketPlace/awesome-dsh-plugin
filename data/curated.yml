@@ -61,6 +61,7 @@ categories:
       - repo: sogoodayo/dsh-livedocs
       - repo: GooDAnDReaDY/dsh-plugin-notify
       - repo: joeseesun/qiaomu-rss-dsh
+      - repo: victoriawey/victoria-wey-plugin
 
   - name: Vision & Multimodal
     slug: vision
